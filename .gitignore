@@ -66,3 +66,6 @@ replay_pid*
 !lib/*.jar
 run/
 server/
+
+# Added by mc-plugin-github-automation
+!gradle/wrapper/gradle-wrapper.jar
